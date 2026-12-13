@@ -14,4 +14,4 @@ Omiscriit is a personal transcription app for iPad that works with the Omi recor
 
 Omiscriit is a private, non-commercial project. It has no accounts, no ads and no server of its own.
 
-[Privacy policy](privacy/)
+[Privacy policy](privacy/) · [Terms of service](terms/)
