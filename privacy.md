@@ -28,3 +28,7 @@ Omiscriit's use and transfer of information received from Google APIs adheres to
 ## Removing your data
 
 Disconnecting Google Drive in the app, or removing Omiscriit's access at [myaccount.google.com/permissions](https://myaccount.google.com/permissions), ends its access to Drive. Deleting the app removes everything it stored on the iPad. Files already saved to Drive or iCloud stay there until the user deletes them.
+
+## Contact
+
+Questions about this policy can be sent to [cartesiancircus@icloud.com](mailto:cartesiancircus@icloud.com).
